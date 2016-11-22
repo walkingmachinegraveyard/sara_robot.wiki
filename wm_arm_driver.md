@@ -18,8 +18,9 @@ Cette classe englobe le contrôle du bras.
 Les méthodes de "wmArm" sont:
 ### stopControlService
 #### description:
-
+Relâcher le contrôle du bras.
 ### startControlService
+Prendre le contrôle du bras.
 ### homeArmService
 ### recoverTorqueFaultService
 ### armStatusService
