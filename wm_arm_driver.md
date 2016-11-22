@@ -17,4 +17,5 @@ Cette section n'a pas encore été rédigé.
 
 # Références
 ### Kinova API Documentation:
-[ file:///opt/kinova/GUI/html/index.html]( file:///opt/kinova/GUI/html/index.html)
+[Kinova API Documentation](file:///opt/kinova/GUI/html/index.html)
+file:///opt/kinova/GUI/html/index.html
