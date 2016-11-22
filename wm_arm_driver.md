@@ -6,35 +6,31 @@ wm_arm_driver sert d’enveloppe(wrapper) a l'API kinova_arm_driver du modèle d
 
 # Fichier importants
 ## wm_arm.cpp
-Fichier où est défini la classe "wmArm". Celle ci englobe le contrôle du bras.
-### Les méthodes de "wmArm" sont:
-* stopControlService
-* startControlService
-* homeArmService
-* recoverTorqueFaultService
-* armStatusService
-* computeBasePlanService
-* computeManipulatorPlanService
-* torqueCallback
-* positionCallback
-* recoverTorqueFault
-* computeBasePlan
-* computeManipulatorPlan
-* computeManipulatorPlan
-
+Fichier où est défini la classe "wmArm".
 
 ## wm_arm_driver_node.cpp
 
 ## execute_plan_action_server.cpp
 
+# la classe wmArm
+Cette classe englobe le contrôle du bras.
+## Méthodes
+Les méthodes de "wmArm" sont:
+### stopControlService
+#### description:
 
-# Utilisation
-Cette section n'a pas encore été rédigé.
-
-
-# Détails techniques
-Cette section n'a pas encore été rédigé.
-
+### startControlService
+### homeArmService
+### recoverTorqueFaultService
+### armStatusService
+### computeBasePlanService
+### computeManipulatorPlanService
+### torqueCallback
+### positionCallback
+### recoverTorqueFault
+### computeBasePlan
+### computeManipulatorPlan
+### computeManipulatorPlan
 
 # Références
 ## Kinova API Documentation:
