@@ -6,7 +6,7 @@ wm_arm_driver sert d’enveloppe(wrapper) pour l'API du bras JACO de Kinova.
 
 # Fichier importants
 ## wm_arm.cpp
-Fichier où est défini la classe "wmArm".
+Fichier où est défini la classe ["wmarm"](https://github.com/WalkingMachine/sara_robot/wiki/La-classe-wmarm)
 
 ## wm_arm_driver_node.cpp
 
