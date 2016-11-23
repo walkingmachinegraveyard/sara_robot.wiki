@@ -18,44 +18,78 @@ Cette classe englobe le contrôle du bras.
 ## Méthodes
 #### stopControlService
 Relâche le contrôle du bras.  
+Reçois:  
+* `wm_arm_msgs::stopArmControl::Request&`
+* `wm_arm_msgs::stopArmControl::Response&`
+
+Retourne:``
 
 #### startControlService
-Prend le contrôle du bras.  
+Prend le contrôle du bras.
+Reçois:  
+* `wm_arm_msgs::startArmControl::Request&`
+* `wm_arm_msgs::startArmControl::Response&`
+
+Retourne:``  
 
 #### homeArmService
-Envoi le bras au home.
+Envoi le bras au home.  
+Reçois:
+* `wm_arm_msgs::homeArm::Request&`
+* `wm_arm_msgs::homeArm::Response&`
+
+Retourne:``
 
 #### recoverTorqueFaultService
-Méthode incomplète. Vas présumément permettre de corriger des erreurs.
+Méthode incomplète. Vas présumément permettre de corriger des erreurs.  
+Reçois:
+Retourne:``  
 
 #### armStatusService
-Méthode incomplète. Vas présumément permettre d'obtenir un message de statu du bras.
+Méthode incomplète. Vas présumément permettre d'obtenir un message de statu du bras.  
+Reçois:
+Retourne:``  
 
 #### computeBasePlanService
 Envoi une demande de plan de trajectoire de la base du robot à moveit.
-Seul les commandes cartésiennes sont accepté.
+Seul les commandes cartésiennes sont accepté.  
+Reçois:
+Retourne:``  
 
 #### computeManipulatorPlanService
 Envoi une demande de plan de trajectoire de l'effecteur du robot à moveit.
-Pour l'instant, seul les espaces de planifications cartésiens sembles êtres supportées.
+Pour l'instant, seul les espaces de planifications cartésiens sembles êtres supportées.  
+Reçois:
+Retourne:``  
 
 #### torqueCallback
 Essaye d'obtenir les valeurs de couple des joints.
-Si le couple dépasse la valeur maximale, le contrôle du bras est relâché.
+Si le couple dépasse la valeur maximale, le contrôle du bras est relâché.  
+Reçois:
+Retourne:``  
 
 #### positionCallback
-Tente d'obtenir les angles des joints en tenant compte des valeurs d'offset.  
-Retourne un `sensor_msgs::JointState`
+Tente d'obtenir les angles des joints en tenant compte des valeurs d'offset.
+Reçois:
+Retourne:`sensor_msgs::JointState`  
 
 #### recoverTorqueFault
-Méthode incomplète. Vas permettre de rattraper les erreurs de couple en éloignant le bras de l'obstacle par incrément.
+Méthode incomplète. Vas permettre de rattraper les erreurs de couple en éloignant le bras de l'obstacle par incrément.  
+Reçois:
+Retourne:``  
 
-#### computeBasePlan
+#### computeBasePlan  
+Reçois:
+Retourne:``  
 
 
-#### computeManipulatorPlan
+#### computeManipulatorPlan  
+Reçois:
+Retourne:``  
 
-#### computeManipulatorPlan
+#### computeManipulatorPlan  
+Reçois:
+Retourne:``  
 
 # Références
 ## Kinova JacoAPI Documentation:
