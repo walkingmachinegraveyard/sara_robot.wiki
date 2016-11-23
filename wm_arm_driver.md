@@ -85,7 +85,7 @@ Retourne:
 Essaye d'obtenir les valeurs de couple des joints.
 Si le couple dépasse la valeur maximale, le contrôle du bras est relâché.  
 Reçois:
-* ros::TimerEvent&
+* `ros::TimerEvent&`
 
 Retourne:
 * `rien`
