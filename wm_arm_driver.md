@@ -13,26 +13,25 @@ Fichier où est défini la classe "wmArm".
 ## execute_plan_action_server.cpp
 
 # la classe wmArm
-Cette classe englobe le contrôle du bras.
+Cette classe englobe le contrôle du bras.  
+
 ## Méthodes
-Les méthodes de "wmArm" sont:
-### stopControlService
-#### description:
-Relâcher le contrôle du bras.
-### startControlService
-Prendre le contrôle du bras.
-### homeArmService
-### recoverTorqueFaultService
-### armStatusService
-### computeBasePlanService
-### computeManipulatorPlanService
-### torqueCallback
-### positionCallback
-### recoverTorqueFault
-### computeBasePlan
-### computeManipulatorPlan
-### computeManipulatorPlan
+#### stopControlService
+Relâche le contrôle du bras.  
+#### startControlService
+Prend le contrôle du bras.  
+#### homeArmService
+#### recoverTorqueFaultService
+#### armStatusService
+#### computeBasePlanService
+#### computeManipulatorPlanService
+#### torqueCallback
+#### positionCallback
+#### recoverTorqueFault
+#### computeBasePlan
+#### computeManipulatorPlan
+#### computeManipulatorPlan
 
 # Références
-## Kinova API Documentation:
-file:///opt/kinova/GUI/html/index.html
+## Kinova JacoAPI Documentation:
+<http://www.ee.oulu.fi/~sunday/jaco/JacoAPI_ProgrammingGuide.pdf>
