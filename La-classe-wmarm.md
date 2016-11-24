@@ -9,7 +9,7 @@ Service qui relâche le contrôle du bras.
 * `wm_arm_msgs::stopArmControl::Response&`
 
 ##### Retourne:
-* `rien`
+* `void`
 
 ### wmArm::startControlService
 Service qui prend le contrôle du bras.
@@ -18,7 +18,7 @@ Service qui prend le contrôle du bras.
 * `wm_arm_msgs::startArmControl::Response&`
 
 ##### Retourne:
-* `rien`  
+* `void`  
 
 ### wmArm::homeArmService
 Envoi le bras au home.  
@@ -27,7 +27,7 @@ Envoi le bras au home.
 * `wm_arm_msgs::homeArm::Response&`
 
 ##### Retourne:
-* `rien`
+* `void`
 
 ### wmArm::recoverTorqueFaultService
 Méthode incomplète. Vas présumément permettre de corriger des erreurs.  
@@ -36,7 +36,7 @@ Méthode incomplète. Vas présumément permettre de corriger des erreurs.
 * `wm_arm_msgs::recoverTorqFault::Response&`
 
 ##### Retourne:
-* `rien`  
+* `void`  
 
 ### wmArm::armStatusService
 Méthode incomplète. Vas présumément permettre d'obtenir un message de statu du bras.  
@@ -45,7 +45,7 @@ Méthode incomplète. Vas présumément permettre d'obtenir un message de statu 
 * `wm_arm_msgs::armStatus::Response&`
 
 ##### Retourne:
-* `rien`  
+* `void`  
 
 ### wmArm::computeBasePlanService
 Envoi une demande de plan de trajectoire de la base du robot à moveit.
@@ -74,7 +74,7 @@ Si le couple dépasse la valeur maximale, le contrôle du bras est relâché.
 * `ros::TimerEvent&`
 
 ##### Retourne:
-* `rien`
+* `void`
 
 ### wmArm::positionCallback
 Tente d'obtenir les angles des joints en tenant compte des valeurs d'offset.
@@ -87,7 +87,7 @@ Tente d'obtenir les angles des joints en tenant compte des valeurs d'offset.
 ### wmArm::recoverTorqueFault
 Méthode incomplète. Vas permettre de rattraper les erreurs de couple en éloignant le bras de l'obstacle par incrément.  
 ##### Reçois:
-* `rien`
+* `void`
 
 ##### Retourne:
 * `int`  
