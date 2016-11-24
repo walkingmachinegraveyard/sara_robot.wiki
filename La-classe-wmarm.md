@@ -81,8 +81,7 @@ Si le couple dépasse la valeur maximale, le contrôle du bras est relâché.
 Tente d'obtenir les angles des joints en tenant compte des valeurs d'offset.
 Publie un `sensor_msgs::JointState` contenant les positions des joints.
 ##### Reçois:
-* `ros::TimerEvent&` Message de déverminage temporel (n'est pas utilisé)
-<http://wiki.ros.org/roscpp/Overview/Timers>
+* [`ros::TimerEvent&`](http://wiki.ros.org/roscpp/Overview/Timers) Message de déverminage temporel (n'est pas utilisé)
 
 ##### Retourne:
 * `void`
