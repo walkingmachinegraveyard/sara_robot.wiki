@@ -55,7 +55,7 @@ Seul les commandes cartésiennes sont accepté.
 * `wm_arm_msgs::computePlan::Response&`
 
 ##### Retourne:
-* `bool`  
+* Un `bool` toujours vrai  
 
 ### wmArm::computeManipulatorPlanService
 Envoi une demande de plan de trajectoire de l'effecteur du robot à moveit.
@@ -65,24 +65,27 @@ Pour l'instant, seul les espaces de planifications cartésiens sembles êtres su
 * `wm_arm_msgs::computePlan::Response&`
 
 ##### Retourne:
-* `bool`  
+* Un `bool` toujours vrai  
 
 ### wmArm::torqueCallback
 Essaye d'obtenir les valeurs de couple des joints.
 Si le couple dépasse la valeur maximale, le contrôle du bras est relâché.  
 ##### Reçois:
-* `ros::TimerEvent&`
+* `ros::TimerEvent&` Message de déverminage temporel (n'est pas utilisé)
+<http://wiki.ros.org/roscpp/Overview/Timers>
 
 ##### Retourne:
 * `void`
 
 ### wmArm::positionCallback
 Tente d'obtenir les angles des joints en tenant compte des valeurs d'offset.
+Publie un `sensor_msgs::JointState` contenant les positions des joints.
 ##### Reçois:
-* `ros::TimerEvent&`
+* `ros::TimerEvent&` Message de déverminage temporel (n'est pas utilisé)
+<http://wiki.ros.org/roscpp/Overview/Timers>
 
 ##### Retourne:
-* `sensor_msgs::JointState`  
+* `void`
 
 ### wmArm::recoverTorqueFault
 Méthode incomplète. Vas permettre de rattraper les erreurs de couple en éloignant le bras de l'obstacle par incrément.  
