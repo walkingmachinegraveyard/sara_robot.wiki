@@ -3,7 +3,7 @@ Cette classe englobe la plupart des contrôles du bras.
 
 ## Méthodes
 ### wmarm::stopControlService
-Relâche le contrôle du bras.  
+Service qui relâche le contrôle du bras.
 ##### Reçois:  
 * `wm_arm_msgs::stopArmControl::Request&`
 * `wm_arm_msgs::stopArmControl::Response&`
@@ -12,7 +12,7 @@ Relâche le contrôle du bras.
 * `rien`
 
 ### wmArm::startControlService
-Prend le contrôle du bras.
+Service qui prend le contrôle du bras.
 ##### Reçois:  
 * `wm_arm_msgs::startArmControl::Request&`
 * `wm_arm_msgs::startArmControl::Response&`
