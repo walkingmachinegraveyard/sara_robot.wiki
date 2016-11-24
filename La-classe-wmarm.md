@@ -88,7 +88,7 @@ Publie un `sensor_msgs::JointState` contenant les positions des joints.
 * `void`
 
 ### wmArm::recoverTorqueFault
-Méthode incomplète. Vas permettre de rattraper les erreurs de couple en éloignant le bras de l'obstacle par incrément.  
+Méthode incomplète. Vas permettre de rattraper les erreurs de couple en éloignant le bras de l'obstacle par incréments successifs.  
 ##### Reçois:
 * `void`
 
