@@ -2,7 +2,7 @@
 Cette classe englobe la plupart des contrôles du bras.  
 
 ## Méthodes
-### stopControlService
+### wmarm::stopControlService
 Relâche le contrôle du bras.  
 ##### Reçois:  
 * `wm_arm_msgs::stopArmControl::Request&`
@@ -11,7 +11,7 @@ Relâche le contrôle du bras.
 ##### Retourne:
 * `rien`
 
-### startControlService
+### wmArm::startControlService
 Prend le contrôle du bras.
 ##### Reçois:  
 * `wm_arm_msgs::startArmControl::Request&`
@@ -20,7 +20,7 @@ Prend le contrôle du bras.
 ##### Retourne:
 * `rien`  
 
-### homeArmService
+### wmArm::homeArmService
 Envoi le bras au home.  
 ##### Reçois:
 * `wm_arm_msgs::homeArm::Request&`
@@ -29,7 +29,7 @@ Envoi le bras au home.
 ##### Retourne:
 * `rien`
 
-### recoverTorqueFaultService
+### wmArm::recoverTorqueFaultService
 Méthode incomplète. Vas présumément permettre de corriger des erreurs.  
 ##### Reçois:
 * `wm_arm_msgs::recoverTorqFault::Request&`
@@ -38,7 +38,7 @@ Méthode incomplète. Vas présumément permettre de corriger des erreurs.
 ##### Retourne:
 * `rien`  
 
-### armStatusService
+### wmArm::armStatusService
 Méthode incomplète. Vas présumément permettre d'obtenir un message de statu du bras.  
 ##### Reçois:
 * `wm_arm_msgs::armStatus::Request&`
@@ -47,7 +47,7 @@ Méthode incomplète. Vas présumément permettre d'obtenir un message de statu 
 ##### Retourne:
 * `rien`  
 
-### computeBasePlanService
+### wmArm::computeBasePlanService
 Envoi une demande de plan de trajectoire de la base du robot à moveit.
 Seul les commandes cartésiennes sont accepté.  
 ##### Reçois:
@@ -57,7 +57,7 @@ Seul les commandes cartésiennes sont accepté.
 ##### Retourne:
 * `bool`  
 
-### computeManipulatorPlanService
+### wmArm::computeManipulatorPlanService
 Envoi une demande de plan de trajectoire de l'effecteur du robot à moveit.
 Pour l'instant, seul les espaces de planifications cartésiens sembles êtres supportées.  
 ##### Reçois:
@@ -67,7 +67,7 @@ Pour l'instant, seul les espaces de planifications cartésiens sembles êtres su
 ##### Retourne:
 * `bool`  
 
-### torqueCallback
+### wmArm::torqueCallback
 Essaye d'obtenir les valeurs de couple des joints.
 Si le couple dépasse la valeur maximale, le contrôle du bras est relâché.  
 ##### Reçois:
@@ -76,7 +76,7 @@ Si le couple dépasse la valeur maximale, le contrôle du bras est relâché.
 ##### Retourne:
 * `rien`
 
-### positionCallback
+### wmArm::positionCallback
 Tente d'obtenir les angles des joints en tenant compte des valeurs d'offset.
 ##### Reçois:
 * `ros::TimerEvent&`
@@ -84,7 +84,7 @@ Tente d'obtenir les angles des joints en tenant compte des valeurs d'offset.
 ##### Retourne:
 * `sensor_msgs::JointState`  
 
-### recoverTorqueFault
+### wmArm::recoverTorqueFault
 Méthode incomplète. Vas permettre de rattraper les erreurs de couple en éloignant le bras de l'obstacle par incrément.  
 ##### Reçois:
 * `rien`
@@ -92,7 +92,7 @@ Méthode incomplète. Vas permettre de rattraper les erreurs de couple en éloig
 ##### Retourne:
 * `int`  
 
-### computeBasePlan  
+### wmArm::computeBasePlan  
 ##### Reçois:
 * `geometry_msgs::PoseStamped&`
 * `moveit::planning_interface::MoveGroup::Plan&`
@@ -101,7 +101,7 @@ Méthode incomplète. Vas permettre de rattraper les erreurs de couple en éloig
 * `bool`
 
 
-### computeManipulatorPlan  
+### wmArm::computeManipulatorPlan  
 ##### Reçois:
 * `geometry_msgs::PoseStamped&`
 * `moveit::planning_interface::MoveGroup::Plan&`
@@ -109,7 +109,7 @@ Méthode incomplète. Vas permettre de rattraper les erreurs de couple en éloig
 ##### Retourne:
 * `bool`  
 
-### computeManipulatorPlan  
+### wmArm::computeManipulatorPlan  
 ##### Reçois:
 * `std::vector<double>&`
 * `moveit::planning_interface::MoveGroup::Plan&`
