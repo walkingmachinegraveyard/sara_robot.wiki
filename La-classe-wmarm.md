@@ -5,8 +5,9 @@ Cette classe englobe la plupart des contrôles du bras.
 ### wmarm::stopControlService
 Service qui relâche le contrôle du bras.
 ##### Reçois:  
-* `wm_arm_msgs::stopArmControl::Request&`
-* `wm_arm_msgs::stopArmControl::Response&`
+* [`wm_arm_msgs::stopArmControl::Request&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/stopArmControl.srv)
+* [`wm_arm_msgs::stopArmControl::Response&`
+](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/stopArmControl.srv)
 
 ##### Retourne:
 * `void`
