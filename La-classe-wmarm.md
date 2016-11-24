@@ -15,8 +15,8 @@ Service qui relâche le contrôle du bras.
 ### wmArm::startControlService
 Service qui prend le contrôle du bras.
 ##### Reçois:  
-* `wm_arm_msgs::startArmControl::Request&`
-* `wm_arm_msgs::startArmControl::Response&`
+* [`wm_arm_msgs::startArmControl::Request&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/startArmControl.srv)
+* [`wm_arm_msgs::startArmControl::Response&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/startArmControl.srv)
 
 ##### Retourne:
 * `void`  
@@ -24,8 +24,8 @@ Service qui prend le contrôle du bras.
 ### wmArm::homeArmService
 Envoi le bras au home.  
 ##### Reçois:
-* `wm_arm_msgs::homeArm::Request&`
-* `wm_arm_msgs::homeArm::Response&`
+* [`wm_arm_msgs::homeArm::Request&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/homeArm.srv)
+* [`wm_arm_msgs::homeArm::Response&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/homeArm.srv)
 
 ##### Retourne:
 * `void`
@@ -33,8 +33,8 @@ Envoi le bras au home.
 ### wmArm::recoverTorqueFaultService
 Méthode incomplète. Vas présumément permettre de corriger des erreurs.  
 ##### Reçois:
-* `wm_arm_msgs::recoverTorqFault::Request&`
-* `wm_arm_msgs::recoverTorqFault::Response&`
+* [`wm_arm_msgs::recoverTorqFault::Request&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/recoverTorqFault.srv)
+* [`wm_arm_msgs::recoverTorqFault::Response&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/recoverTorqFault.srv)
 
 ##### Retourne:
 * `void`  
@@ -52,8 +52,8 @@ Méthode incomplète. Vas présumément permettre d'obtenir un message de statu 
 Envoi une demande de plan de trajectoire de la base du robot à moveit.
 Seul les commandes cartésiennes sont accepté.  
 ##### Reçois:
-* `wm_arm_msgs::computePlan::Request&`
-* `wm_arm_msgs::computePlan::Response&`
+* [`wm_arm_msgs::computePlan::Request&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/computePlan.srv)
+* [`wm_arm_msgs::computePlan::Response&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/computePlan.srv)
 
 ##### Retourne:
 * Un `bool` toujours vrai  
@@ -62,8 +62,8 @@ Seul les commandes cartésiennes sont accepté.
 Envoi une demande de plan de trajectoire de l'effecteur du robot à moveit.
 Pour l'instant, seul les espaces de planifications cartésiens sembles êtres supportées.  
 ##### Reçois:
-* `wm_arm_msgs::computePlan::Request&`
-* `wm_arm_msgs::computePlan::Response&`
+* [`wm_arm_msgs::computePlan::Request&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/computePlan.srv)
+* [`wm_arm_msgs::computePlan::Response&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/computePlan.srv)
 
 ##### Retourne:
 * Un `bool` toujours vrai  
@@ -72,8 +72,7 @@ Pour l'instant, seul les espaces de planifications cartésiens sembles êtres su
 Essaye d'obtenir les valeurs de couple des joints.
 Si le couple dépasse la valeur maximale, le contrôle du bras est relâché.  
 ##### Reçois:
-* `ros::TimerEvent&` Message de déverminage temporel (n'est pas utilisé)
-<http://wiki.ros.org/roscpp/Overview/Timers>
+* [`ros::TimerEvent&`](http://wiki.ros.org/roscpp/Overview/Timers) Message de déverminage temporel (n'est pas utilisé)
 
 ##### Retourne:
 * `void`
