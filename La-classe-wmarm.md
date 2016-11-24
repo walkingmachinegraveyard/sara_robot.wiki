@@ -41,8 +41,8 @@ Méthode incomplète. Vas présumément permettre de corriger des erreurs.
 ### wmArm::armStatusService
 Méthode incomplète. Vas présumément permettre d'obtenir un message de statu du bras.  
 ##### Reçois:
-* `wm_arm_msgs::armStatus::Request&`
-* `wm_arm_msgs::armStatus::Response&`
+* [`wm_arm_msgs::armStatus::Request&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/armStatus.srv)
+* [`wm_arm_msgs::armStatus::Response&`](https://github.com/WalkingMachine/sara_commun/blob/face_recognition/wm_arm_msgs/srv/armStatus.srv)
 
 ##### Retourne:
 * `void`  
