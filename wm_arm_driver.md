@@ -1,6 +1,6 @@
 1. ## Décharge
-Cette documentation à été rédigé par rétro ingénierie du code existant. Des erreurs d'interprétations peuvent donc s'y trouver.
-
+ * Cette documentation à été rédigé par rétro ingénierie du code existant. Des erreurs d'interprétations peuvent donc s'y trouver.
+ * La documentation est encore incomplète. Il se peut donc peut qu'il manque des informations.
 1. ## Informations générales
 wm_arm_driver sert d’enveloppe(wrapper) pour l'API du bras JACO de Kinova.
 
