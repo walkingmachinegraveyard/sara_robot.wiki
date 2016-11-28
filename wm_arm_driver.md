@@ -13,5 +13,5 @@ Fichier où est défini la classe ["wmarm"](https://github.com/WalkingMachine/sa
 ## execute_plan_action_server.cpp
 
 # Références
-## Kinova JacoAPI Documentation:
+<https://github.com/WalkingMachine/sara_robot/tree/master/wm_arm_driver>
 <http://www.ee.oulu.fi/~sunday/jaco/JacoAPI_ProgrammingGuide.pdf>
