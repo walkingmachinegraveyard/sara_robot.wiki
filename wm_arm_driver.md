@@ -5,7 +5,7 @@
 
 1. ## Informations générales
 
-wm_arm_driver sert d’enveloppe(wrapper) pour l'API du bras JACO de Kinova.
+    wm_arm_driver sert d’enveloppe(wrapper) pour l'API du bras JACO de Kinova.
 
 1. ## Fichier importants
 
