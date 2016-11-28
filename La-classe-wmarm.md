@@ -118,3 +118,6 @@ Méthode incomplète. Vas permettre de rattraper les erreurs de couple en éloig
 
 ##### Retourne:
 * `bool`  
+
+## Références
+<https://github.com/WalkingMachine/sara_robot/blob/master/wm_arm_driver/src/wm_arm.cpp>
