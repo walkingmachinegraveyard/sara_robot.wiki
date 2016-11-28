@@ -1,7 +1,9 @@
 1. ## Description
+
 Cette classe englobe la plupart des contrôles du bras.  
 
 1. ## Méthodes
+
  1. ### wmarm::stopControlService  
      Service qui relâche le contrôle du bras.  
      ##### Reçois:
