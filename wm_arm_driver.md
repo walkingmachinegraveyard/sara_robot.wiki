@@ -5,8 +5,8 @@ Cette documentation à été rédigé par rétro ingénierie du code existant. D
 wm_arm_driver sert d’enveloppe(wrapper) pour l'API du bras JACO de Kinova.
 
 ## Fichier importants
-* ["wmarm"](https://github.com/WalkingMachine/sara_robot/wiki/La-classe-wmarm)
-* ["execute_plan_action_server"](https://github.com/WalkingMachine/sara_robot/wiki/execute_plan_action_server)
+* [wmarm](https://github.com/WalkingMachine/sara_robot/wiki/La-classe-wmarm)
+* [execute_plan_action_server](https://github.com/WalkingMachine/sara_robot/wiki/execute_plan_action_server)
 
 
 ## Références
